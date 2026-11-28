@@ -1,21 +1,41 @@
+# Digital Metallurgy Lab
 
-## Digital Metallurgy Lab
-*Where Traditional Metallurgy Meets Modern Data Science*
+*Where steelmaking fundamentals meet machine learning.*
 
-**Transforming steel manufacturing through data-driven insights and digital innovation.**
+I'm Nageswara Rao, a metallurgical engineer with 14+ years in integrated steel plants: blast furnace operations, steelmaking, and rail mill finishing, flash butt welding and NDT. This lab is the code companion to my **Steel × AI** video series: every episode gets a notebook you can run, which works through the metallurgy, the formula behind it, and a small machine-learning model.
 
-This repository bridges the gap between classical metallurgical engineering and cutting-edge data analytics, bringing 14+ years of steel plant operational expertise into the digital age. Here you'll find practical applications of data science, machine learning, and process optimization techniques specifically tailored for the metals industry.
+The idea is simple. **An ML model in a steel plant is only as good as the metallurgy behind it.** Each notebook starts from the physics and chemistry, then shows where data and ML add value, and where they fail if the fundamentals are ignored.
 
-### What You'll Find:
-🔬 **Process Optimization Models** - Data-driven approaches to maximize production efficiency and quality  
-📊 **Metallurgical Data Analysis** - Real-world case studies from steel manufacturing operations  
-🛡️ **Quality Assurance Analytics** - Statistical methods for maintaining zero-defect production standards  
-⚡ **Operational Intelligence** - Dashboards and visualizations for plant performance monitoring  
-🔧 **Digital Transformation Tools** - Modern solutions for traditional metallurgical challenges  
+## Steel × AI notebooks
 
-### Built For:
-- Metallurgical engineers transitioning to data-driven operations
-- Data scientists working in manufacturing and materials science
-- Plant managers seeking operational excellence through analytics
-- Students and researchers in digital materials science
+| Day | Topic | The formula | The ML part |
+|---|---|---|---|
+| 1 | [Predicting BOF endpoint carbon and temperature](steel-x-ai/day01-bof-endpoint/notebook.ipynb) | Oxygen balance: 0.933 Nm³ O₂ per kg C | Static charge model vs gradient boosting with off-gas data |
+| 2 | [Why your BOF throws iron into the slag](steel-x-ai/day02-slag-feo/notebook.ipynb) | [%C] × [%O] ≈ 0.0025 at ≈ 1600 °C | Predicting end-of-blow slag FeO, with partial dependence |
+| 3 | [Your blast furnace has a hidden thermometer](steel-x-ai/day03-bf-silicon/notebook.ipynb) | SiO₂ + C → SiO + CO; τ = V / Q | Forecasting hot metal Si 3 h ahead, with and without lagged inputs |
 
+New notebooks are added as the series continues.
+
+## Run them
+
+Open any notebook on GitHub to read it with its outputs, or run it in Google Colab or locally:
+
+```bash
+pip install -r requirements.txt
+jupyter notebook steel-x-ai/
+```
+
+## About the data
+
+All datasets in `steel-x-ai/` are **synthetic**. They are generated inside each notebook from textbook relationships with deliberate noise, for teaching. They do not represent any real plant, and no company's operating data is used anywhere in this repository. Where published studies are discussed, they are linked.
+
+## Other material
+
+`explorations/` holds earlier experiments: a history of metals used, an animated metal-usage map, and a plot.
+
+## Connect
+
+Comments, corrections and ideas are welcome, especially from people working on AI and data in steel and metals. Open an issue, or comment on the videos.
+
+- LinkedIn: [linkedin.com/in/nageswara-rao-n](https://www.linkedin.com/in/nageswara-rao-n)
+- Email: nag2sign@gmail.com
