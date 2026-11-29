@@ -14,6 +14,7 @@ The idea is simple. **An ML model in a steel plant is only as good as the metall
 | 2 | [Why your BOF throws iron into the slag](steel-x-ai/day02-slag-feo/notebook.ipynb) | [%C] × [%O] ≈ 0.0025 at ≈ 1600 °C | Predicting end-of-blow slag FeO, with partial dependence |
 | 3 | [Your blast furnace has a hidden thermometer](steel-x-ai/day03-bf-silicon/notebook.ipynb) | SiO₂ + C → SiO + CO; τ = V / Q | Forecasting hot metal Si 3 h ahead, with and without lagged inputs |
 | Special | [How an AI agent works, in plant language](steel-x-ai/special-ai-agent-anatomy/notebook.ipynb) | C + ½O₂ → CO: ≈ 0.933 Nm³ O₂ per kg C | A tiny agent with an oxygen-balance tool, guardrail, memory and an eval suite that catches a silent model update |
+| Special | [Your steel plant doesn't need an AI agent](steel-x-ai/special-workflow-not-agent/notebook.ipynb) ([Short](steel-x-ai/special-workflow-not-agent/short.mp4)) | C + ½O₂ → CO and the BOF heat balance | A four-step workflow (heat balance + ML residual + operator approval) evaluated on 300 unseen heats: 69 % → 91 % within ±15 °C |
 
 New notebooks are added as the series continues.
 
