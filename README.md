@@ -19,6 +19,14 @@ The idea is simple. **An ML model in a steel plant is only as good as the metall
 
 New notebooks are added as the series continues.
 
+## EAF & green steel
+
+A second series, on the electric arc furnace and what it takes to call steel green, with a small model package underneath it: an energy balance for one heat, a carbon balance by scope, and India's green steel taxonomy. Every number is checked against published plant data. Start at [eaf-green-steel/](eaf-green-steel/).
+
+| # | Episode | The formula | The model or ML part |
+|---|---|---|---|
+| 1 | [One tonne, five routes: where the CO₂ of steel comes from](eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) | E = (H_steel + H_slag + Q_FeO + Q_loss − Q_O₂ − H_hot) / η | Five routes rated on India's taxonomy; a regression that predicts well and still misjudges oxygen |
+
 ## Run them
 
 Open any notebook on GitHub to read it with its outputs, or run it in Google Colab or locally:
@@ -30,7 +38,7 @@ jupyter notebook steel-x-ai/
 
 ## About the data
 
-All datasets in `steel-x-ai/` are **synthetic**. They are generated inside each notebook from textbook relationships with deliberate noise, for teaching. They do not represent any real plant, and no company's operating data is used anywhere in this repository. Where published studies are discussed, they are linked.
+All datasets in `steel-x-ai/` and `eaf-green-steel/` are **synthetic**. They are generated inside each notebook from textbook relationships with deliberate noise, for teaching. They do not represent any real plant, and no company's operating data is used anywhere in this repository. Where published studies are discussed, they are linked.
 
 ## Other material
 
