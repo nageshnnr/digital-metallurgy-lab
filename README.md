@@ -23,7 +23,7 @@ New notebooks are added as the series continues.
 
 | Tool | What it does |
 |---|---|
-| [Incident-to-Competency](incident-to-competency/) | Turns a Hindi-English voice note about a plant incident into a management note, the competency gaps behind it (TCF codes with evidence), a micro-module, an MCQ bank and a closure tracker. Replays furnace data to find failed ignitions, skipped purges and pressure spikes. Runs offline; synthetic data only. |
+| [Incident-to-Competency](incident-to-competency/) | Turns a Hindi-English voice note about a plant incident into a management note, the competency gaps behind it, a micro-module, an MCQ test and a closure tracker, and replays furnace data to find failed ignitions and skipped purges. Code free on request. |
 
 ## Run them
 
