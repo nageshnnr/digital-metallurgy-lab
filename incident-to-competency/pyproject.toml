@@ -1,0 +1,25 @@
+[project]
+name = "incident-to-competency"
+version = "0.1.0"
+description = "Turn a shop-floor voice report into an incident note, competency gaps, a micro-module, an MCQ test and a closure tracker."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Nageswara Rao N"}]
+dependencies = ["pyyaml", "pandas", "numpy", "matplotlib", "python-docx"]
+
+[project.optional-dependencies]
+audio = ["sherpa-onnx", "soundfile"]
+dev = ["pytest"]
+
+[project.scripts]
+i2c = "i2c.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

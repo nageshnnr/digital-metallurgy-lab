@@ -1,0 +1,144 @@
+# Shop-floor lexicon: how things are actually said on an Indian steel plant floor.
+# Each signal lists English, Romanised Hindi and Devanagari variants, including
+# the misspellings speech-to-text models really produce (e.g. "इगनाइट", "परनस").
+# Matching is case-insensitive substring matching on the transcript.
+
+signals:
+  furnace:
+    - furnace
+    - fernace
+    - भट्टी
+    - भट्ठी
+    - फरनस
+    - फर्नेस
+    - परनस
+    - परनेस
+    - परनास
+    - फरनेस
+  burner:
+    - burner
+    - बर्नर
+  light_up:
+    - light up
+    - light-up
+    - लाइट अप
+    - firing
+  ignition_failure:
+    - not ignite
+    - did not ignite
+    - didn't ignite
+    - failed ignition
+    - ignite nahi
+    - इगनाइट नहीं
+    - इग्राइट नहीं
+    - इगनेट नहीं
+    - नहीं जला
+    - jala nahi
+    - नहीं हुआ तो
+  manual_ignition:
+    - manual
+    - मैनुवली
+    - मैनुअली
+    - मैनुआल
+    - masaal
+    - मसाल
+    - torch
+    - jute
+    - जूट
+  spark_igniter:
+    - spark
+    - स्पार्क
+    - पार्क होता
+    - igniter
+  gas_accumulation:
+    - gas bhar
+    - गैस भर
+    - गेस भर
+    - गेज बर
+    - गैस अंदर
+    - gas accumulated
+    - unburnt gas
+  positive_pressure:
+    - positive pressure
+    - पॉजिटिव प्रशर
+    - पॉजिटिव प्रेशर
+    - pressure
+    - प्रशर
+  flame_out_door:
+    - flame came out
+    - flame bahar
+    - फ्लेम
+    - फ्लेम आया
+    - बाहर आया
+    - बाहर निकला
+    - flash
+  door_opening:
+    - door
+    - गेट खोल
+    - gate khol
+    - दरवाजा
+    - गेट कोल
+  discharge_area:
+    - discharge
+    - डिस्चार्ज
+    - दिश्चार्ज
+    - डिशार्ज
+    - इस्चार्ज
+  pulpit:
+    - pulpit
+    - पुल्पिट
+    - प्लुपिट
+    - पुलपिट
+  line_of_fire:
+    - khade the
+    - खड़े थे
+    - standing
+    - मीटर दूर
+    - metre away
+    - meter away
+  onlookers:
+    - देखने के लिए
+    - देखनेक लिए
+    - watching
+  ppe_gap:
+    - face shield
+    - फेशिल्ड
+    - फेस शील्ड
+    - without ppe
+    - ppe nahi
+    - नही पेना
+    - नहीं पहना
+  gas_monitor:
+    - gas monitor
+    - ग्यास मोनिटर
+    - ग्यास मॉनिटर
+    - गैस मॉनिटर
+    - co monitor
+  burn_injury:
+    - burn
+    - जल गया
+    - जला
+    - इंजुरी
+    - एंजूर
+    - injur
+    - percent
+    - "%"
+    - हाथ का पंजा
+    - रगड़ा
+  medical_response:
+    - MMP
+    - hospital
+    - अस्पताल
+    - सेक्टर नाइन
+    - sector 9
+    - sector nine
+    - admit
+    - एडमिट
+  purge:
+    - purge
+    - purging
+    - पर्ज
+  charging:
+    - चार्ज
+    - charging
+    - charge

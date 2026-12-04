@@ -19,6 +19,12 @@ The idea is simple. **An ML model in a steel plant is only as good as the metall
 
 New notebooks are added as the series continues.
 
+## Tools for the shop floor
+
+| Tool | What it does |
+|---|---|
+| [Incident-to-Competency](incident-to-competency/) | Turns a Hindi-English voice note about a plant incident into a management note, the competency gaps behind it (TCF codes with evidence), a micro-module, an MCQ bank and a closure tracker. Replays furnace data to find failed ignitions, skipped purges and pressure spikes. Runs offline; synthetic data only. |
+
 ## Run them
 
 Open any notebook on GitHub to read it with its outputs, or run it in Google Colab or locally:

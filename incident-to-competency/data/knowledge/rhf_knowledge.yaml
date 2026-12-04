@@ -1,0 +1,122 @@
+# Knowledge base used to build micro-modules and MCQs for each competency.
+# IMPORTANT: draft content. Every item must be validated by a subject matter
+# expert (SME) before release on the LMS (e-Abhigyan / iGoT).
+
+RHF-OPS-01:
+  key_points:
+    - Light burners only from the position and method written in the approved SOP.
+    - After a failed ignition, shut the burner gas valve at once. Do not keep trying.
+    - Never re-ignite into a furnace that has not been purged after a failed attempt.
+    - Manual ignition with a torch through an open door is a high-risk practice; it must be risk-assessed and authorised, or stopped.
+  mcqs:
+    - q: The pulpit ignition attempt fails and no flame is seen. What is the correct next step?
+      options:
+        - Try the igniter again immediately
+        - Open the door and light the burner with a torch
+        - Shut the gas, purge the furnace, then attempt again as per SOP
+        - Increase gas flow so it lights more easily
+      answer: 2
+      why: Gas keeps collecting while nothing burns. Shutting it off and purging removes the fuel that causes a delayed-ignition flash.
+    - q: Why is lighting a burner with a torch through an open door dangerous after failed ignitions?
+      options:
+        - The torch may go out
+        - Accumulated gas can ignite all at once and flame comes out of the open door
+        - It wastes jute
+        - It takes longer than pulpit ignition
+      answer: 1
+      why: The door is the easiest exit for a sudden pressure rise, so the flame comes straight at the person holding the torch.
+RHF-OPS-02:
+  key_points:
+    - Purging means blowing air through the furnace to remove unburnt fuel before any ignition attempt.
+    - Standards for fuel-fired furnaces (for example NFPA 86) call for a purge of about four furnace volumes of fresh air before ignition.
+    - Purge must be repeated after every failed ignition, not only at cold start.
+  mcqs:
+    - q: When must the furnace be purged?
+      options:
+        - Only at cold start after a shutdown
+        - Before every ignition attempt, including after a failed one
+        - Once a shift
+        - Only if the gas monitor alarms
+      answer: 1
+      why: A failed attempt leaves unburnt gas behind, which is exactly what purging removes.
+RHF-OPS-03:
+  key_points:
+    - A sudden burning of accumulated gas raises furnace pressure in a fraction of a second.
+    - Furnace doors and peep holes are the release path, so the flame comes out there.
+    - Keep doors closed during ignition attempts unless the SOP says otherwise.
+  mcqs:
+    - q: During a delayed ignition, where is the flame most likely to come out?
+      options:
+        - Through the chimney only
+        - Through open doors and peep holes
+        - Through the burner air line
+        - It stays inside the furnace
+      answer: 1
+      why: Open doors are the path of least resistance for the pressure rise.
+RHF-SAF-01:
+  key_points:
+    - Mixed gas and coke oven gas are flammable; blast furnace gas is also highly toxic because of carbon monoxide.
+    - A gas monitor protects you from breathing gas; it does not protect you from a flash.
+    - Delayed ignition is the main fire hazard during light-up.
+  mcqs:
+    - q: A portable gas monitor is not alarming at the furnace door. Are you safe from a flame flash?
+      options:
+        - Yes, no alarm means no hazard
+        - No, the monitor detects toxic gas near you, not gas collected inside the furnace
+        - Yes, if the door is open
+        - Only if you are wearing gloves
+      answer: 1
+      why: The monitor samples air around you. Gas collected inside the furnace can still ignite and flash outward.
+RHF-SAF-02:
+  key_points:
+    - Mark a no-go zone in front of furnace doors during light-up.
+    - Only the authorised crew stays nearby, and never in line with the door.
+    - Onlookers and visitors keep out of the zone.
+  mcqs:
+    - q: Where should the crew stand during burner light-up?
+      options:
+        - Directly in front of the door to watch the flame
+        - To the side, outside the line of the door opening
+        - Inside the discharge area
+        - Anywhere within 1 metre
+      answer: 1
+      why: Standing to the side keeps you out of the flame path if gas ignites suddenly.
+RHF-SAF-03:
+  key_points:
+    - Light-up work needs a face shield and flame-retardant clothing even if the spot is normally cool.
+    - PPE is chosen for the worst credible event, not for normal conditions.
+  mcqs:
+    - q: Why is a face shield needed during light-up even where heat is not normally felt?
+      options:
+        - It is a uniform rule only
+        - Protection must match the worst credible event, such as a flame flash
+        - To keep dust away
+        - It is not needed
+      answer: 1
+      why: PPE is selected for what can go wrong, not for what usually happens.
+RHF-MNT-01:
+  key_points:
+    - Repeated ignition failures point to igniter, pilot, flame scanner or gas valve problems.
+    - Log every failed ignition; a rising count is an early warning.
+  mcqs:
+    - q: Pulpit ignition fails three times this week on the same burner. What should happen?
+      options:
+        - Continue lighting manually
+        - Raise a maintenance job to check igniter, pilot, scanner and valve
+        - Ignore it if the burner lights later
+        - Increase the gas pressure
+      answer: 1
+      why: Repeated failures are a maintenance signal; fixing them removes the reason for risky manual ignition.
+RHF-EMR-01:
+  key_points:
+    - Cool burns with clean running water for at least 20 minutes; do not apply creams or ice.
+    - Move the injured person away from the hazard, then call medical help.
+  mcqs:
+    - q: First aid for a minor heat burn on the hand is to
+      options:
+        - Apply ice directly
+        - Cool under clean running water for about 20 minutes
+        - Apply oil or ghee
+        - Cover tightly and continue work
+      answer: 1
+      why: Running water limits tissue damage; ice, oil and creams make it worse.
