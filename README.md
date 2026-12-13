@@ -27,6 +27,7 @@ A second series, on the electric arc furnace and what it takes to call steel gre
 |---|---|---|---|
 | 1 | [One tonne, five routes: where the CO₂ of steel comes from](eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) | E = (H_steel + H_slag + Q_FeO + Q_loss − Q_O₂ − H_hot) / η | Five routes rated on India's taxonomy; a regression that predicts well and still misjudges oxygen |
 | 2 | [Real numbers: what the papers say, and what a meter says](eaf-green-steel/ep02-real-numbers/notebook.ipynb) | E_Scope2 = kWh × grid factor | Twelve published studies against the balance; a year of real 15-minute meter data; a forecast that leaks and one that doesn't |
+| ✎ | [Worked numericals: mass and energy balance of one EAF heat](eaf-green-steel/worked-numericals/notebook.ipynb) | Fe, C, O and slag balances; E = Σ heat terms / η | One 70/30 scrap–DRI heat by hand: 1,032 kg charge, 135 kg slag, 488 kWh/t; checked against the model |
 
 ## Tools for the shop floor
 
@@ -38,7 +39,7 @@ A second series, on the electric arc furnace and what it takes to call steel gre
 
 Open any notebook on GitHub to read it with its outputs, or run it in your browser with Google Colab, nothing to install:
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) EAF Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) EAF Episode 2 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/steel-x-ai/day01-bof-endpoint/notebook.ipynb) Steel × AI Day 1
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) EAF Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) EAF Episode 2 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/worked-numericals/notebook.ipynb) EAF worked numericals · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/steel-x-ai/day01-bof-endpoint/notebook.ipynb) Steel × AI Day 1
 
 Any other notebook opens the same way: replace `github.com` with `colab.research.google.com/github` in its address. Or locally:
 
