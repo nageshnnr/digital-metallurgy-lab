@@ -19,6 +19,15 @@ The idea is simple. **An ML model in a steel plant is only as good as the metall
 
 New notebooks are added as the series continues.
 
+## EAF & green steel
+
+A second series, on the electric arc furnace and what it takes to call steel green, with a small model package underneath it: an energy balance for one heat, a carbon balance by scope, and India's green steel taxonomy. Every number is checked against published plant data. Start at [eaf-green-steel/](eaf-green-steel/).
+
+| # | Episode | The formula | The model or ML part |
+|---|---|---|---|
+| 1 | [One tonne, five routes: where the CO₂ of steel comes from](eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) | E = (H_steel + H_slag + Q_FeO + Q_loss − Q_O₂ − H_hot) / η | Five routes rated on India's taxonomy; a regression that predicts well and still misjudges oxygen |
+| 2 | [Real numbers: what the papers say, and what a meter says](eaf-green-steel/ep02-real-numbers/notebook.ipynb) | E_Scope2 = kWh × grid factor | Twelve published studies against the balance; a year of real 15-minute meter data; a forecast that leaks and one that doesn't |
+
 ## Tools for the shop floor
 
 | Tool | What it does |
@@ -27,7 +36,11 @@ New notebooks are added as the series continues.
 
 ## Run them
 
-Open any notebook on GitHub to read it with its outputs, or run it in Google Colab or locally:
+Open any notebook on GitHub to read it with its outputs, or run it in your browser with Google Colab, nothing to install:
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) EAF Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) EAF Episode 2 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/steel-x-ai/day01-bof-endpoint/notebook.ipynb) Steel × AI Day 1
+
+Any other notebook opens the same way: replace `github.com` with `colab.research.google.com/github` in its address. Or locally:
 
 ```bash
 pip install -r requirements.txt
@@ -36,7 +49,11 @@ jupyter notebook steel-x-ai/
 
 ## About the data
 
-All datasets in `steel-x-ai/` are **synthetic**. They are generated inside each notebook from textbook relationships with deliberate noise, for teaching. They do not represent any real plant, and no company's operating data is used anywhere in this repository. Where published studies are discussed, they are linked.
+The datasets in `steel-x-ai/` and in EAF Episode 1 are **synthetic**. They are generated inside each notebook from textbook relationships with deliberate noise, for teaching, and do not represent any real plant.
+
+EAF Episode 2 uses **real, openly licensed data**, kept in `eaf-green-steel/data/` with its credits: EAF figures from twelve published studies (POSTED database, Potsdam Institute for Climate Impact Research, CC BY 4.0) and a year of 15-minute meter readings from a Korean steel plant (UCI Machine Learning Repository, CC BY 4.0).
+
+No SAIL or other employer's operating data is used anywhere in this repository. Where published studies are discussed, they are linked.
 
 ## Other material
 
