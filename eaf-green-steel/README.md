@@ -3,9 +3,9 @@
   <br><br>
   <p><em>Green steel, worked out one heat at a time.</em></p>
   <img src="https://img.shields.io/badge/series-EAF%20%26%20green%20steel-3fbf6f?labelColor=20252b" alt="Series: EAF and green steel">
-  <img src="https://img.shields.io/badge/episodes-1%20of%2010-3fbf6f?labelColor=20252b" alt="Episodes: 1 of 10">
+  <img src="https://img.shields.io/badge/episodes-2%20of%2011-3fbf6f?labelColor=20252b" alt="Episodes: 2 of 11">
   <img src="https://img.shields.io/badge/python-3.10%2B-3fbf6f?labelColor=20252b" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/data-synthetic%20%2B%20published-3fbf6f?labelColor=20252b" alt="Data: synthetic and published">
+  <img src="https://img.shields.io/badge/data-published%20%2B%20real%20meter-3fbf6f?labelColor=20252b" alt="Data: published and real meter data">
 </div>
 
 ---
@@ -28,13 +28,18 @@ So every model here is small enough to read end to end, and every number it
 gives is compared with something a plant or a published survey reports. When
 the two disagree, the notebook says so and says why.
 
-> **Status: Episode 1 out.** The energy balance lands inside published plant
-> ranges for scrap, cold DRI, hot DRI and hot metal charges without being
+> **Status: Episodes 1 and 2 out.** The energy balance lands inside published
+> plant ranges for scrap, cold DRI, hot DRI and hot metal charges without being
 > fitted to any of them. The carbon model follows the taxonomy's boundary
-> (Scope 1, Scope 2 and a limited Scope 3, per tonne of finished steel). All
-> heats in the notebooks are synthetic.
+> (Scope 1, Scope 2 and a limited Scope 3, per tonne of finished steel).
+> Episode 1's heats are synthetic; Episode 2 uses only real, openly licensed
+> data (twelve published studies, and a year of a steel plant's meter).
 
 ## Run
+
+In the browser, no installation: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) Episode 2
+
+On a laptop:
 
 ```bash
 pip install -r ../requirements.txt
@@ -63,7 +68,8 @@ for r in preset_routes():
 | `greensteel/taxonomy.py` | Greenness percentage and star rating, India 2024 |
 | `greensteel/data.py` | Every published value the model is checked against, with its source |
 | `tests/` | The checks below, as tests |
-| `ep01-…/` | One folder per episode, a notebook in each |
+| `ep01-…/`, `ep02-…/` | One folder per episode, a notebook in each |
+| `data/` | Real datasets used by the episodes, with their sources and licences |
 | `scripts/make_header.py` | Draws the furnace at the top of this page |
 
 To follow one heat from the bucket to a star rating:
@@ -119,17 +125,18 @@ the iron before the iron reaches the furnace.
 | # | Episode | The formula | The model or ML part |
 |---|---|---|---|
 | 1 | [One tonne, five routes: where the CO₂ of steel comes from](ep01-one-tonne-five-routes/notebook.ipynb) | E = (H_steel + H_slag + Q_FeO + Q_loss − Q_O₂ − H_hot) / η | Five routes rated on India's taxonomy; a regression that predicts well and still gets oxygen's value wrong by a factor of six |
-| 2 | Inside the arc: a heat's power profile | P = √3 · U · I · cos φ; arc length and radiation | Bore-in, melt, flat bath; when foamy slag shields the walls |
-| 3 | Foamy slag | FeO + C → Fe + CO, slag basicity and viscosity | Predicting power-on time from carbon and oxygen injection |
-| 4 | Scrap is not one material | Cu and Sn stay in the steel; dilution balance | Choosing a scrap mix for a copper limit at least cost |
-| 5 | DRI, HBI and hot DRI | Metallisation, carbon and gangue in the energy balance | The kWh price of one point of metallisation |
-| 6 | India's coal DRI | Kiln carbon balance, char and coal quality | What it would take to bring a kiln route under 2.2 |
-| 7 | Hydrogen DRI | Fe₂O₃ + 3H₂ → 2Fe + 3H₂O; ≈ 50 kWh per kg H₂ | Electricity for one tonne of steel, end to end |
-| 8 | Grid, PPA and hour of the day | Scope 2: location-based and market-based | Scheduling heats against a solar day |
-| 9 | CBAM for an exporter | Embedded emissions and the default values | Filling one product's declaration from plant data |
-| 10 | A digital twin of one heat | The balance of episodes 1–5, run per minute | A soft sensor for bath temperature between samples |
+| 2 | [Real numbers: what the papers say, and what a meter says](ep02-real-numbers/notebook.ipynb) | E_Scope2 = kWh × grid factor | Twelve studies against the balance; a forecast with R² = 1.00 that leaks, and an honest one |
+| 3 | Inside the arc: a heat's power profile | P = √3 · U · I · cos φ; arc length and radiation | Bore-in, melt, flat bath; when foamy slag shields the walls |
+| 4 | Foamy slag | FeO + C → Fe + CO, slag basicity and viscosity | Predicting power-on time from carbon and oxygen injection |
+| 5 | Scrap is not one material | Cu and Sn stay in the steel; dilution balance | Choosing a scrap mix for a copper limit at least cost |
+| 6 | DRI, HBI and hot DRI | Metallisation, carbon and gangue in the energy balance | The kWh price of one point of metallisation |
+| 7 | India's coal DRI | Kiln carbon balance, char and coal quality | What it would take to bring a kiln route under 2.2 |
+| 8 | Hydrogen DRI | Fe₂O₃ + 3H₂ → 2Fe + 3H₂O; ≈ 50 kWh per kg H₂ | Electricity for one tonne of steel, end to end |
+| 9 | Grid, PPA and hour of the day | Scope 2: location-based and market-based | Scheduling heats against a solar day |
+| 10 | CBAM for an exporter | Embedded emissions and the default values | Filling one product's declaration from plant data |
+| 11 | A digital twin of one heat | The balance of episodes 1 and 3–6, run per minute | A soft sensor for bath temperature between samples |
 
-Episodes 2 to 10 are planned and will change as I learn.
+Episodes 3 to 11 are planned and will change as I learn.
 
 ## Sources
 
