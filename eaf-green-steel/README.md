@@ -37,7 +37,7 @@ the two disagree, the notebook says so and says why.
 
 ## Run
 
-In the browser, no installation: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) Episode 2
+In the browser, no installation: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep01-one-tonne-five-routes/notebook.ipynb) Episode 1 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/ep02-real-numbers/notebook.ipynb) Episode 2 · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nageshnnr/digital-metallurgy-lab/blob/main/eaf-green-steel/worked-numericals/notebook.ipynb) Worked numericals
 
 On a laptop:
 
@@ -69,6 +69,7 @@ for r in preset_routes():
 | `greensteel/data.py` | Every published value the model is checked against, with its source |
 | `tests/` | The checks below, as tests |
 | `ep01-…/`, `ep02-…/` | One folder per episode, a notebook in each |
+| `worked-numericals/` | Mass and energy balance of one heat, worked by hand step by step, with practice problems |
 | `data/` | Real datasets used by the episodes, with their sources and licences |
 | `scripts/make_header.py` | Draws the furnace at the top of this page |
 
@@ -126,6 +127,7 @@ the iron before the iron reaches the furnace.
 |---|---|---|---|
 | 1 | [One tonne, five routes: where the CO₂ of steel comes from](ep01-one-tonne-five-routes/notebook.ipynb) | E = (H_steel + H_slag + Q_FeO + Q_loss − Q_O₂ − H_hot) / η | Five routes rated on India's taxonomy; a regression that predicts well and still gets oxygen's value wrong by a factor of six |
 | 2 | [Real numbers: what the papers say, and what a meter says](ep02-real-numbers/notebook.ipynb) | E_Scope2 = kWh × grid factor | Twelve studies against the balance; a forecast with R² = 1.00 that leaks, and an honest one |
+| ✎ | [Worked numericals: mass and energy balance of one heat](worked-numericals/notebook.ipynb) | Fe, C, O and slag balances; E = Σ heat terms / η | Every step by hand, checked against the model; rules of thumb and five practice problems |
 | 3 | Inside the arc: a heat's power profile | P = √3 · U · I · cos φ; arc length and radiation | Bore-in, melt, flat bath; when foamy slag shields the walls |
 | 4 | Foamy slag | FeO + C → Fe + CO, slag basicity and viscosity | Predicting power-on time from carbon and oxygen injection |
 | 5 | Scrap is not one material | Cu and Sn stay in the steel; dilution balance | Choosing a scrap mix for a copper limit at least cost |
